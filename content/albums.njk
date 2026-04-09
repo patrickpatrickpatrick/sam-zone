@@ -1,11 +1,11 @@
 ---js
 const eleventyNavigation = {
-	key: "Portfolio",
+	key: "Photos",
 	order: 2
 };
 
 const eleventyComputed = {
-	title: "Portfolio"
+	title: "Photos"
 }
 ---
 
@@ -47,23 +47,12 @@ const eleventyComputed = {
 	}
 {% endcss %}
 
-<h1>{{ title }}</h1>
+<h1>Photos</h1>
 
 <div class="albums-grid">
-	{%- for album in albums %}
-		{% set cover_photo %}
-			{% if album.cover_photo %}
-				{{ photos[album.cover_photo].file }}
-			{% else %}
-				{{ album.photos[0].file }}
-			{% endif %}
-		{% endset %}
-
-		<a href="/album/{{ album.name | slugify }}">
-			<img class="albums-grid__img" src="{{ environment.mediaURL }}/{{ cover_photo }}" />
-			<span class="albums-grid__name">
-				{{ album.name }}
-			</span>
-		</a>
-	{%- endfor %}
+  {%- for name, photo in photos %}
+    <a href="/photo/{{ photo.name | slugify }}">
+      <img class="albums-grid__img" src="{{ environment.mediaURL }}/{{ photo.file }}" alt="{{ photo.description }}" />
+    </a>
+  {%- endfor %}
 </div>

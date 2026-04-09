@@ -49,4 +49,6 @@ permalink: "photo/{{ photo.name | slugify }}/"
 
 <img src="{{ environment.mediaURL }}/{{ photo.file }}" />
 
+{{ photo.name }}
+
 {{ photo.detail }}

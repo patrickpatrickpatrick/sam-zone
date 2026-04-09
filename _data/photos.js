@@ -1,5 +1,5 @@
 import Fetch from "@11ty/eleventy-fetch";
-import { parse, stringify } from 'yaml'
+import { parse } from 'yaml'
 
 export default async function () {
   const remoteData = await Fetch(`${process.env.DATA_URL}${process.env.COMMIT_HASH || 'main'}/data.yml`, {
