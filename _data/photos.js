@@ -22,7 +22,7 @@ export default async function () {
       [photo.name]: {
         ...photo,
         album: name,
-        featured: featured_photos.indexOf(photo.name) >= 0
+        featured: photo.featured || featured_photos.indexOf(photo.name) >= 0
       }
     }), {})
   })).then((values) => {
