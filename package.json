@@ -48,9 +48,12 @@
 	},
 	"dependencies": {
 		"@11ty/eleventy-fetch": "^5.1.0",
+		"@notionhq/client": "^5.18.0",
 		"@zachleat/heading-anchors": "^1.0.3",
 		"markdown-it": "^14.1.0",
 		"node-fetch": "^3.3.2",
-		"yaml": "^2.8.0"
+		"notion-to-md": "^3.1.9",
+		"slugify": "^1.6.9",
+		"yaml": "^2.8.3"
 	}
 }
